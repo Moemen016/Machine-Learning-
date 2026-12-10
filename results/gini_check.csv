@@ -1,0 +1,3 @@
+dataset,Gini(parent),manual best root split,manual weighted Gini,sklearn root split,sklearn weighted Gini,same impurity
+Dermatology,0.7988,num__thinning of the suprapapillary epidermis,0.5587,num__thinning of the suprapapillary epidermis,0.5587,True
+Skin Cancer (HAM10000),0.5233,num__age,0.4691,num__age,0.4691,True

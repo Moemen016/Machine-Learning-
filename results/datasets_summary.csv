@@ -1,0 +1,12 @@
+,Dermatology,Skin Cancer (HAM10000)
+rows raw,366.0,10015.0
+rows,366.0,10015.0
+features,34.0,3.0
+numeric,34.0,1.0
+categorical,0.0,2.0
+classes,6.0,7.0
+majority class %,30.6,66.9
+imbalance ratio,5.6,58.3
+% missing,0.06,1.16
+duplicates removed,0.0,0.0
+groups,,7470.0
